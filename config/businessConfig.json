@@ -1,0 +1,19 @@
+{
+  "name": "Demo Catering",
+  "logo": "",
+  "contact": {
+    "name": "Demo catering team",
+    "phone": "+12025550101",
+    "address": "Example City",
+    "email": "",
+    "whatsapp": "",
+    "socialLinks": []
+  },
+  "seo": {
+    "homeTitle": "{businessName} — Catering & Private-Event Chefs",
+    "menuTitle": "Daily Menu & Catering Orders — {businessName}",
+    "homeDescription": "Seasonal catering, private chefs and beautiful menus for weddings, celebrations and corporate events.",
+    "menuDescription": "Fresh rice dishes, snacks and full meal orders from {businessName} in {address}."
+  },
+  "quoteNotificationSubject": "New {businessName} enquiry #{quoteId} — {eventType}"
+}

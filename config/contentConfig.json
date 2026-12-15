@@ -1,0 +1,154 @@
+{
+  "tagline": [
+    "Unforgettable food,",
+    "beautifully catered",
+    "for the moments that matter."
+  ],
+  "about": "A boutique catering house and private-chef team crafting seasonal menus for the moments that matter.",
+  "hero": {
+    "badge": "Sample catering website",
+    "intro": "{businessName} is a boutique catering house and private-chef team crafting seasonal menus for weddings, celebrations, and corporate events — from passed canapés to full plated dinners.",
+    "sourceClaim": "Seasonal & locally sourced",
+    "sourceValue": "100%"
+  },
+  "statistics": {
+    "events": "620",
+    "guests": "84,000",
+    "years": "14",
+    "reviewRating": "4.9",
+    "reviewCount": "300+"
+  },
+  "images": {
+    "placeholder": "/img/placeholder.png",
+    "homeHero": "",
+    "menuHero": "",
+    "homeCta": "",
+    "menuCta": "",
+    "defaultCta": "",
+    "menuBackground": ""
+  },
+  "services": {
+    "eyebrow": "Tamil food & traditions",
+    "heading": [
+      "A feast for",
+      "every celebration"
+    ],
+    "intro": "From wedding sappadu to festival offerings, discover the traditional dishes that bring Tamil celebrations to the table.",
+    "items": [
+      {
+        "title": "Wedding Sappadu",
+        "text": "The grand Tamil wedding feast served on a banana leaf with a variety of traditional dishes and sweets.",
+        "image": ""
+      },
+      {
+        "title": "Pongal Festival Food",
+        "text": "Traditional offerings of Sakkarai Pongal and Ven Pongal, made during the harvest festival of Pongal.",
+        "image": ""
+      },
+      {
+        "title": "Temple Prasadam",
+        "text": "Sacred and flavorful dishes like Puliyodarai, Chakkarai Pongal and Curd Rice, offered in Tamil Nadu temples.",
+        "image": ""
+      },
+      {
+        "title": "Seemantham (Valaikappu) Spread",
+        "text": "Traditional sweets and snacks served during Seemantham (Valaikappu) functions.",
+        "image": ""
+      },
+      {
+        "title": "Karthigai Deepam Offerings",
+        "text": "Traditional treats like Nei Appam, Pori and Ellu Urundai prepared for the Karthigai Deepam festival.",
+        "image": ""
+      },
+      {
+        "title": "Tamil Nadu Function Sweets",
+        "text": "A delightful selection of traditional sweets commonly served at Tamil Nadu family functions and celebrations.",
+        "image": ""
+      }
+    ]
+  },
+  "dietary": {
+    "heading": [
+      "Traditional menus for",
+      "your guests"
+    ],
+    "intro": "Tell us what you’re celebrating, which dishes your family looks forward to, and what your guests need from the menu.",
+    "items": [
+      [
+        "Vegetarian sappadu",
+        "Plan a traditional banana-leaf meal with rice, vegetable sides, appalam and sweets."
+      ],
+      [
+        "Dietary requests",
+        "Share any food allergies or dietary restrictions when you enquire so we can discuss ingredients and suitable dishes."
+      ],
+      [
+        "Menus for traditional celebrations",
+        "Choose dishes for your occasion, from wedding sappadu and Pongal offerings to Seemantham sweets and snacks."
+      ]
+    ]
+  },
+  "dishes": {
+    "heading": [
+      "Dishes made for",
+      "everyday"
+    ],
+    "intro": "Explore our rice dishes, snacks and meal options."
+  },
+  "booking": {
+    "steps": [
+      [
+        "Enquire",
+        "Tell us your date, guest count and the mood you’re after. We reply within one working day with ideas and a ballpark quote."
+      ],
+      [
+        "Menu & tasting",
+        "We design a bespoke menu together, then invite you to a private tasting to finalise every dish and pairing."
+      ],
+      [
+        "We cater",
+        "Our chefs and front-of-house team arrive, set up, cook on site and clear away — you don’t lift a finger."
+      ],
+      [
+        "You celebrate",
+        "Relax with your guests while we take care of the food, the service and every detail on the day."
+      ]
+    ],
+    "intro": "Share a few details and we’ll come back with a tailored menu proposal and an itemised quote. No obligation, no pressure — just great food ideas.",
+    "reply": "A real member of our events team responds within one working day.",
+    "pricing": "Per-person rates with everything itemised — no surprise service charges.",
+    "complimentaryTastingOverGuests": 30
+  },
+  "menu": {
+    "heading": [
+      "Our daily",
+      "menu"
+    ],
+    "priceHeading": [
+      "Fresh favourites,",
+      "fair prices"
+    ],
+    "priceIntro": "Choose from our daily rice dishes and snacks."
+  },
+  "homeCta": {
+    "eyebrow": "Let’s plan it",
+    "heading": "Request your",
+    "emphasis": "catering quote",
+    "text": "Dates fill quickly in peak season. Send us your details and we’ll craft a menu proposal for your celebration."
+  },
+  "menuCta": {
+    "eyebrow": "Meal bookings",
+    "heading": "Ready to place",
+    "emphasis": "an order?",
+    "text": "Contact us for meal bookings and bulk orders."
+  },
+  "chat": {
+    "prompts": [
+      "Daily menu & prices",
+      "{mealOptions}",
+      "Event catering",
+      "Owner contact"
+    ],
+    "welcome": "Hello! I am the {businessName} assistant. Ask me about our daily menu prices, {mealOptions}, event catering, or how to reach {contactName}."
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "currency": "INR",
+  "dishes": [
+    {
+      "id": "biryani",
+      "name": "Biryani",
+      "description": "Biryani served with the chicken pieces and boiled egg.",
+      "tags": [
+        "nv"
+      ],
+      "image": "",
+      "dailyPrice": null
+    },
+    {
+      "id": "curd-rice",
+      "name": "Curd Rice",
+      "description": "Curd rice with toppings.",
+      "tags": [],
+      "image": "",
+      "dailyPrice": 50
+    },
+    {
+      "id": "egg-gravy",
+      "name": "Egg Gravy",
+      "description": "Egg gravy served with boiled egg.",
+      "tags": [
+        "nv"
+      ],
+      "image": "",
+      "dailyPrice": null
+    },
+    {
+      "id": "lemon-rice",
+      "name": "Lemon Rice",
+      "description": "Lemon rice served with lemon wedges on the side.",
+      "tags": [],
+      "image": "",
+      "dailyPrice": 50
+    },
+    {
+      "id": "non-veg-meals",
+      "name": "Non-Veg Meals",
+      "description": "A non-vegetarian meal served on a banana leaf.",
+      "tags": [
+        "nv"
+      ],
+      "image": "",
+      "dailyPrice": null
+    },
+    {
+      "id": "vada",
+      "name": "Vada",
+      "description": "Vada served with accompaniments.",
+      "tags": [],
+      "image": "",
+      "dailyPrice": 10
+    },
+    {
+      "id": "veg-biryani",
+      "name": "Veg Biryani",
+      "description": "Vegetable biryani.",
+      "tags": [
+        "v"
+      ],
+      "image": "",
+      "dailyPrice": 60
+    },
+    {
+      "id": "veg-meals",
+      "name": "Veg Meals",
+      "description": "A vegetarian meal served on a banana leaf.",
+      "tags": [
+        "v"
+      ],
+      "image": "",
+      "dailyPrice": null
+    },
+    {
+      "id": "tomato-rice",
+      "name": "Tomato Rice",
+      "description": "Tomato rice.",
+      "tags": [],
+      "image": "",
+      "dailyPrice": 50
+    },
+    {
+      "id": "coriander-rice",
+      "name": "Coriander Rice",
+      "description": "",
+      "tags": [],
+      "image": "",
+      "dailyPrice": 50
+    },
+    {
+      "id": "tamarind-rice",
+      "name": "Tamarind Rice",
+      "description": "",
+      "tags": [],
+      "image": "",
+      "dailyPrice": 50
+    },
+    {
+      "id": "boiled-egg",
+      "name": "Boiled Egg",
+      "description": "",
+      "tags": [],
+      "image": "",
+      "dailyPrice": 20
+    }
+  ],
+  "featuredDishes": [
+    "biryani",
+    "curd-rice",
+    "egg-gravy",
+    "lemon-rice",
+    "non-veg-meals",
+    "vada",
+    "veg-biryani",
+    "veg-meals",
+    "tomato-rice"
+  ],
+  "dailyMenu": [
+    "veg-biryani",
+    "tomato-rice",
+    "coriander-rice",
+    "curd-rice",
+    "lemon-rice",
+    "tamarind-rice",
+    "vada",
+    "boiled-egg"
+  ],
+  "mealOptions": [
+    "Veg & Non-Veg Full Meals"
+  ],
+  "packages": [],
+  "eventTypes": [
+    {
+      "id": "wedding",
+      "label": "Wedding"
+    },
+    {
+      "id": "corporate",
+      "label": "Corporate event"
+    },
+    {
+      "id": "private-party",
+      "label": "Private party"
+    },
+    {
+      "id": "cocktail",
+      "label": "Cocktail reception"
+    },
+    {
+      "id": "buffet",
+      "label": "Buffet"
+    },
+    {
+      "id": "plated",
+      "label": "Plated dinner"
+    }
+  ],
+  "currencyPrefix": "₹"
+}

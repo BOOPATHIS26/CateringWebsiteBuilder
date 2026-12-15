@@ -1,0 +1,21 @@
+{
+  "id": "modern",
+  "label": "Modern",
+  "entry": "index.jsx",
+  "html": "modern/index.html",
+  "files": [
+    "index.jsx",
+    "Pages.jsx",
+    "QuoteSection.jsx",
+    "Chat.jsx",
+    "modern.css",
+    "assets/feast.webp"
+  ],
+  "appearance": [
+    "background",
+    "text",
+    "accent",
+    "headingFont",
+    "bodyFont"
+  ]
+}

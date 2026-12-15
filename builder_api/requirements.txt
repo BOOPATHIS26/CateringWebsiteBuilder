@@ -1,0 +1,3 @@
+-r ../backend/requirements.txt
+Pillow>=11,<13
+python-multipart>=0.0.22,<1

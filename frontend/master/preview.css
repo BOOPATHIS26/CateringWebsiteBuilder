@@ -1,0 +1,49 @@
+html[data-preview-bar] {
+  --preview-bar-height: 48px;
+  scroll-padding-top: var(--preview-bar-height);
+}
+
+html[data-preview-bar] #root {
+  padding-top: var(--preview-bar-height);
+}
+
+html[data-preview-bar="traditional"] .catering-nav {
+  top: var(--preview-bar-height);
+}
+
+.theme-preview-bar {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 1100;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: var(--preview-bar-height);
+  padding: 0 12px;
+  background: #182339;
+  color: #fff;
+  font: 600 14px/1.2 system-ui, sans-serif;
+}
+
+.theme-preview-bar select {
+  padding: 4px;
+  border: 1px solid #b9c4db;
+  border-radius: 4px;
+  background: #fff;
+  color: #182339;
+  font: inherit;
+}
+
+.theme-preview-bar a {
+  margin-left: auto;
+  color: #fff;
+  white-space: nowrap;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.theme-preview-bar :focus-visible {
+  outline: 2px solid #ffda85;
+  outline-offset: 2px;
+}

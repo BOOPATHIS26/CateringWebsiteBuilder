@@ -1,0 +1,712 @@
+{
+  "type": "object",
+  "properties": {
+    "businessConfig": {
+      "type": "object",
+      "required": [
+        "name",
+        "logo",
+        "contact",
+        "seo",
+        "quoteNotificationSubject"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[^\\r\\n]+$"
+        },
+        "logo": {
+          "type": "string",
+          "pattern": "^$|^/[^/\\s][^\\s]*$|^https?://[^\\s]+$"
+        },
+        "contact": {
+          "type": "object",
+          "required": [
+            "name",
+            "phone",
+            "address",
+            "email",
+            "whatsapp",
+            "socialLinks"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1
+            },
+            "phone": {
+              "type": "string",
+              "pattern": "^\\+[1-9][0-9]{6,14}$"
+            },
+            "address": {
+              "type": "string",
+              "minLength": 1
+            },
+            "email": {
+              "type": "string",
+              "pattern": "^$|^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$"
+            },
+            "whatsapp": {
+              "type": "string",
+              "pattern": "^$|^\\+[1-9][0-9]{6,14}$"
+            },
+            "socialLinks": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "label",
+                  "url"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "label": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "url": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "^https?://[^\\s]+$"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "seo": {
+          "type": "object",
+          "required": [
+            "homeTitle",
+            "menuTitle",
+            "homeDescription",
+            "menuDescription"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "homeTitle": {
+              "type": "string",
+              "minLength": 1
+            },
+            "menuTitle": {
+              "type": "string",
+              "minLength": 1
+            },
+            "homeDescription": {
+              "type": "string",
+              "minLength": 1
+            },
+            "menuDescription": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "quoteNotificationSubject": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^(?:[^{}\\r\\n]|\\{(?:businessName|quoteId|eventType)\\})+$"
+        },
+        "appearance": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "background": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            },
+            "text": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            },
+            "accent": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            },
+            "headingFont": {
+              "enum": [
+                "system",
+                "georgia",
+                "arial",
+                "trebuchet"
+              ]
+            },
+            "bodyFont": {
+              "enum": [
+                "system",
+                "georgia",
+                "arial",
+                "trebuchet"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "menuConfig": {
+      "type": "object",
+      "required": [
+        "currency",
+        "dishes",
+        "featuredDishes",
+        "dailyMenu",
+        "mealOptions",
+        "packages",
+        "eventTypes",
+        "currencyPrefix"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "currency": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Z]{3}$"
+        },
+        "dishes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "name",
+              "description",
+              "tags",
+              "image",
+              "dailyPrice"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "description": {
+                "type": "string"
+              },
+              "tags": {
+                "type": "array",
+                "items": {
+                  "enum": [
+                    "v",
+                    "nv"
+                  ]
+                },
+                "uniqueItems": true
+              },
+              "image": {
+                "type": "string",
+                "pattern": "^$|^/[^/\\s][^\\s]*$|^https?://[^\\s]+$"
+              },
+              "dailyPrice": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0
+              }
+            }
+          }
+        },
+        "featuredDishes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "dailyMenu": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "mealOptions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "packages": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "price"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "price": {
+                "type": "number",
+                "minimum": 0
+              }
+            }
+          }
+        },
+        "eventTypes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "label"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+                "enum": [
+                  "wedding",
+                  "corporate",
+                  "private-party",
+                  "cocktail",
+                  "buffet",
+                  "plated"
+                ]
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "minItems": 1
+        },
+        "currencyPrefix": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "contentConfig": {
+      "type": "object",
+      "required": [
+        "tagline",
+        "about",
+        "hero",
+        "statistics",
+        "images",
+        "services",
+        "dietary",
+        "dishes",
+        "booking",
+        "menu",
+        "homeCta",
+        "menuCta",
+        "chat"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "tagline": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "about": {
+          "type": "string",
+          "minLength": 1
+        },
+        "hero": {
+          "type": "object",
+          "required": [
+            "badge",
+            "intro",
+            "sourceClaim",
+            "sourceValue"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "badge": {
+              "type": "string",
+              "minLength": 1
+            },
+            "intro": {
+              "type": "string",
+              "minLength": 1
+            },
+            "sourceClaim": {
+              "type": "string",
+              "minLength": 1
+            },
+            "sourceValue": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "statistics": {
+          "type": "object",
+          "required": [
+            "events",
+            "guests",
+            "years",
+            "reviewRating",
+            "reviewCount"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "events": {
+              "type": "string",
+              "minLength": 1
+            },
+            "guests": {
+              "type": "string",
+              "minLength": 1
+            },
+            "years": {
+              "type": "string",
+              "minLength": 1
+            },
+            "reviewRating": {
+              "type": "string",
+              "minLength": 1
+            },
+            "reviewCount": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "images": {
+          "type": "object",
+          "required": [
+            "placeholder",
+            "homeHero",
+            "menuHero",
+            "homeCta",
+            "menuCta",
+            "defaultCta",
+            "menuBackground"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "placeholder": {
+              "type": "string",
+              "pattern": "^$|^/[^/\\s][^\\s]*$|^https?://[^\\s]+$",
+              "minLength": 1
+            },
+            "homeHero": {
+              "type": "string",
+              "pattern": "^$|^/[^/\\s][^\\s]*$|^https?://[^\\s]+$"
+            },
+            "menuHero": {
+              "type": "string",
+              "pattern": "^$|^/[^/\\s][^\\s]*$|^https?://[^\\s]+$"
+            },
+            "homeCta": {
+              "type": "string",
+              "pattern": "^$|^/[^/\\s][^\\s]*$|^https?://[^\\s]+$"
+            },
+            "menuCta": {
+              "type": "string",
+              "pattern": "^$|^/[^/\\s][^\\s]*$|^https?://[^\\s]+$"
+            },
+            "defaultCta": {
+              "type": "string",
+              "pattern": "^$|^/[^/\\s][^\\s]*$|^https?://[^\\s]+$"
+            },
+            "menuBackground": {
+              "type": "string",
+              "pattern": "^$|^/[^/\\s][^\\s]*$|^https?://[^\\s]+$"
+            }
+          }
+        },
+        "services": {
+          "type": "object",
+          "required": [
+            "eyebrow",
+            "heading",
+            "intro",
+            "items"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "eyebrow": {
+              "type": "string",
+              "minLength": 1
+            },
+            "heading": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 2,
+              "maxItems": 2
+            },
+            "intro": {
+              "type": "string",
+              "minLength": 1
+            },
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "title",
+                  "text",
+                  "image"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "title": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "text": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "image": {
+                    "type": "string",
+                    "pattern": "^$|^/[^/\\s][^\\s]*$|^https?://[^\\s]+$"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "dietary": {
+          "type": "object",
+          "required": [
+            "heading",
+            "intro",
+            "items"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "heading": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 2,
+              "maxItems": 2
+            },
+            "intro": {
+              "type": "string",
+              "minLength": 1
+            },
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 2,
+                "maxItems": 2
+              }
+            }
+          }
+        },
+        "dishes": {
+          "type": "object",
+          "required": [
+            "heading",
+            "intro"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "heading": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 2,
+              "maxItems": 2
+            },
+            "intro": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "booking": {
+          "type": "object",
+          "required": [
+            "steps",
+            "intro",
+            "reply",
+            "pricing",
+            "complimentaryTastingOverGuests"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "steps": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 2,
+                "maxItems": 2
+              }
+            },
+            "intro": {
+              "type": "string",
+              "minLength": 1
+            },
+            "reply": {
+              "type": "string",
+              "minLength": 1
+            },
+            "pricing": {
+              "type": "string",
+              "minLength": 1
+            },
+            "complimentaryTastingOverGuests": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "menu": {
+          "type": "object",
+          "required": [
+            "heading",
+            "priceHeading",
+            "priceIntro"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "heading": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 2,
+              "maxItems": 2
+            },
+            "priceHeading": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 2,
+              "maxItems": 2
+            },
+            "priceIntro": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "homeCta": {
+          "type": "object",
+          "required": [
+            "eyebrow",
+            "heading",
+            "emphasis",
+            "text"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "eyebrow": {
+              "type": "string",
+              "minLength": 1
+            },
+            "heading": {
+              "type": "string",
+              "minLength": 1
+            },
+            "emphasis": {
+              "type": "string",
+              "minLength": 1
+            },
+            "text": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "menuCta": {
+          "type": "object",
+          "required": [
+            "eyebrow",
+            "heading",
+            "emphasis",
+            "text"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "eyebrow": {
+              "type": "string",
+              "minLength": 1
+            },
+            "heading": {
+              "type": "string",
+              "minLength": 1
+            },
+            "emphasis": {
+              "type": "string",
+              "minLength": 1
+            },
+            "text": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "chat": {
+          "type": "object",
+          "required": [
+            "prompts",
+            "welcome"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "prompts": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "welcome": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      }
+    }
+  },
+  "required": [
+    "businessConfig",
+    "menuConfig",
+    "contentConfig"
+  ],
+  "additionalProperties": false
+}

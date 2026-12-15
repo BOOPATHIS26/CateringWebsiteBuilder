@@ -1,0 +1,37 @@
+{
+  "id": "traditional",
+  "label": "Traditional",
+  "entry": "index.jsx",
+  "html": "index.html",
+  "files": [
+    "index.jsx",
+    "pages/HomePage.jsx",
+    "pages/MenusPage.jsx",
+    "components/CallToActionSection.jsx",
+    "components/ChatWidget.jsx",
+    "components/DietarySection.jsx",
+    "components/DietTag.jsx",
+    "components/DishesSection.jsx",
+    "components/Footer.jsx",
+    "components/HowItWorksSection.jsx",
+    "components/Navbar.jsx",
+    "components/PackagesSection.jsx",
+    "components/PageLayout.jsx",
+    "components/QuoteForm.jsx",
+    "components/QuoteSection.jsx",
+    "components/Reveal.jsx",
+    "components/ServicesSection.jsx",
+    "components/StatsSection.jsx",
+    "styles/bootstrap.min.css",
+    "styles/site.css",
+    "styles/style.css"
+  ],
+  "fontStylesheet": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Mulish:wght@400;600;700;800&display=swap",
+  "appearance": [
+    "background",
+    "text",
+    "accent",
+    "headingFont",
+    "bodyFont"
+  ]
+}
